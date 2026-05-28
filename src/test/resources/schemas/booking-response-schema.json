@@ -1,0 +1,39 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "Booking Response",
+  "description": "Schema for the flat booking object returned by GET /booking/{id}, PUT /booking/{id}, and PATCH /booking/{id}. Note: this is NOT the create response shape (which wraps the booking under a 'booking' key).",
+  "type": "object",
+  "required": ["firstname", "lastname", "totalprice", "depositpaid", "bookingdates"],
+  "properties": {
+    "firstname": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lastname": {
+      "type": "string",
+      "minLength": 1
+    },
+    "totalprice": {
+      "type": "number"
+    },
+    "depositpaid": {
+      "type": "boolean"
+    },
+    "bookingdates": {
+      "type": "object",
+      "required": ["checkin", "checkout"],
+      "properties": {
+        "checkin": {
+          "type": "string"
+        },
+        "checkout": {
+          "type": "string"
+        }
+      }
+    },
+    "additionalneeds": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

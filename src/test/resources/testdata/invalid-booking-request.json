@@ -1,0 +1,9 @@
+{
+  "lastname": "NoFirstname",
+  "totalprice": -1,
+  "depositpaid": "not-a-boolean",
+  "bookingdates": {
+    "checkin": "2025-12-31",
+    "checkout": "2025-01-01"
+  }
+}

@@ -1,0 +1,8 @@
+target/
+.idea/
+*.iml
+.DS_Store
+allure-results/
+.allure/
+config.local.properties
+*.class

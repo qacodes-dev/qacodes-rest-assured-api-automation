@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "Error Response",
+  "description": "Schema for error/reason responses such as the one returned by POST /auth with bad credentials: {reason: 'Bad credentials'}",
+  "type": "object",
+  "properties": {
+    "reason": {
+      "type": "string"
+    },
+    "token": {
+      "type": "string"
+    }
+  }
+}
